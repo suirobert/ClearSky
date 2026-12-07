@@ -106,5 +106,14 @@
   "antes": 19,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Loja hacia las 01:00: 60% (antes 19%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-07T01:31:26",
+  "ciudad": "Machala",
+  "hora": "2026-12-07T03:00",
+  "prob": 60,
+  "antes": 25,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Machala hacia las 03:00: 60% (antes 25%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
