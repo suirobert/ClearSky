@@ -321,3 +321,20 @@
 2026-12-07 05:05 Santo Domingo: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
 2026-12-07 05:05 Loja: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
 2026-12-07 05:06 Ambato: el aeropuerto solo reportó 10% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-07 12:01 pronóstico Guayaquil: HTTP Error 429: Too Many Requests
+2026-12-07 12:01 pronóstico Quito: HTTP Error 429: Too Many Requests
+2026-12-07 12:01 pronóstico Manta: HTTP Error 429: Too Many Requests
+2026-12-07 12:01 pronóstico Salinas: HTTP Error 429: Too Many Requests
+2026-12-07 12:02 pronóstico Esmeraldas: HTTP Error 429: Too Many Requests
+2026-12-07 12:02 pronóstico Cuenca: HTTP Error 429: Too Many Requests
+2026-12-07 12:02 pronóstico Machala: HTTP Error 429: Too Many Requests
+2026-12-07 12:02 pronóstico Portoviejo: HTTP Error 429: Too Many Requests
+2026-12-07 12:03 pronóstico Santo Domingo: HTTP Error 429: Too Many Requests
+2026-12-07 12:03 pronóstico Loja: HTTP Error 429: Too Many Requests
+2026-12-07 12:03 pronóstico Ambato: HTTP Error 429: Too Many Requests
+2026-12-07 12:03 pronóstico Latacunga: HTTP Error 429: Too Many Requests
+2026-12-07 12:04 pronóstico Coca: HTTP Error 429: Too Many Requests
+2026-12-07 12:04 pronóstico Lago Agrio: HTTP Error 429: Too Many Requests
+2026-12-07 12:04 pronóstico Macas: HTTP Error 429: Too Many Requests
+2026-12-07 12:04 pronóstico Galápagos: HTTP Error 429: Too Many Requests
+2026-12-07 12:04 no se pudo descargar ningún pronóstico; se conserva la página anterior
