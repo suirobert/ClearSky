@@ -371,3 +371,7 @@
 2026-12-11 12:06 pronóstico Macas: HTTP Error 429: Too Many Requests
 2026-12-11 12:06 pronóstico Galápagos: HTTP Error 429: Too Many Requests
 2026-12-11 12:06 no se pudo descargar ningún pronóstico; se conserva la página anterior
+2026-12-12 13:01 Machala: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-12 13:01 Santo Domingo: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-12 13:01 Loja: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-12 13:01 Ambato: el aeropuerto solo reportó 10% de las horas (mínimo 25%); se mantiene la configuración anterior
