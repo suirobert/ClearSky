@@ -378,3 +378,7 @@
 2026-12-12 16:31 pronóstico Galápagos: HTTP Error 429: Too Many Requests
 2026-12-12 16:31 mapa: HTTP Error 429: Too Many Requests (la página se publica sin mapa)
 2026-12-12 16:31 temperaturas normales: HTTP Error 429: Too Many Requests (sin aviso de onda de calor)
+2026-12-13 15:03 Machala: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-13 15:03 Santo Domingo: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-13 15:03 Loja: el aeropuerto solo reportó 0% de las horas (mínimo 25%); se mantiene la configuración anterior
+2026-12-13 15:03 Ambato: el aeropuerto solo reportó 9% de las horas (mínimo 25%); se mantiene la configuración anterior
