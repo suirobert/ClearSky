@@ -115,5 +115,14 @@
   "antes": 25,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Machala hacia las 03:00: 60% (antes 25%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-16T06:03:01",
+  "ciudad": "Salinas",
+  "hora": "2026-12-16T06:00",
+  "prob": 77,
+  "antes": 43,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Salinas hacia las 06:00: 77% (antes 43%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
