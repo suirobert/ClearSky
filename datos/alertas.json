@@ -133,5 +133,14 @@
   "antes": 35,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Galápagos hacia las 14:00: 66% (antes 35%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-19T19:47:01",
+  "ciudad": "Salinas",
+  "hora": "2026-12-19T21:00",
+  "prob": 72,
+  "antes": 37,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Salinas hacia las 21:00: 72% (antes 37%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
