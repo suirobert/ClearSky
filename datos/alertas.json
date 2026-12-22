@@ -160,5 +160,14 @@
   "antes": 16,
   "tormenta": true,
   "texto": "⛈️ Tormenta probable en Santo Domingo hacia las 07:00: 60% (antes 16%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-22T06:49:42",
+  "ciudad": "Manta",
+  "hora": "2026-12-22T06:00",
+  "prob": 67,
+  "antes": 32,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Manta hacia las 06:00: 67% (antes 32%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
