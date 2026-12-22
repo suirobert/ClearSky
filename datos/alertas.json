@@ -151,5 +151,14 @@
   "antes": 29,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Salinas hacia las 21:00: 71% (antes 29%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-22T03:01:06",
+  "ciudad": "Santo Domingo",
+  "hora": "2026-12-22T07:00",
+  "prob": 60,
+  "antes": 16,
+  "tormenta": true,
+  "texto": "⛈️ Tormenta probable en Santo Domingo hacia las 07:00: 60% (antes 16%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
