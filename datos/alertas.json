@@ -169,5 +169,14 @@
   "antes": 32,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Manta hacia las 06:00: 67% (antes 32%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-22T15:05:15",
+  "ciudad": "Machala",
+  "hora": "2026-12-22T16:00",
+  "prob": 87,
+  "antes": 54,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Machala hacia las 16:00: 87% (antes 54%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
