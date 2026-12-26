@@ -178,5 +178,14 @@
   "antes": 54,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Machala hacia las 16:00: 87% (antes 54%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-26T01:05:10",
+  "ciudad": "Machala",
+  "hora": "2026-12-26T02:00",
+  "prob": 81,
+  "antes": 23,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Machala hacia las 02:00: 81% (antes 23%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
