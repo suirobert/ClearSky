@@ -196,5 +196,14 @@
   "antes": 16,
   "tormenta": false,
   "texto": "🌧️ Lluvia probable en Santo Domingo hacia las 12:00: 60% (antes 16%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
+ },
+ {
+  "creado": "2026-12-31T14:33:18",
+  "ciudad": "Machala",
+  "hora": "2026-12-31T18:00",
+  "prob": 77,
+  "antes": 44,
+  "tormenta": false,
+  "texto": "🌧️ Lluvia probable en Machala hacia las 18:00: 77% (antes 44%). Pronóstico verificado: https://suirobert.github.io/ClearSky/"
  }
 ]
